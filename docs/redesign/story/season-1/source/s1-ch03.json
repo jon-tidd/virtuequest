@@ -17,7 +17,7 @@
   "opening_block": {
     "legend": "[[tierc:legend|default:none]]",
     "gp_reply": null,
-    "last_time": "Last time: at every door on the lane the answer was \"Not I,\" until [[child:eldest]] said, \"I'll help.\""
+    "last_time": "Last time: every door said \"Not I\" until [[child:eldest]] said \"I'll help,\" [[cast:Hild]]'s question in a pocket."
   },
   "paragraphs": [
     {
@@ -696,6 +696,7 @@
     "The key act no longer waits seven paragraphs: the eldest carries the lantern round into the lee as soon as he names it, and the hands rule now comes before the yawn. The stars paragraph is cut, to keep the chapter inside 750 to 850 words and the Pause & ask inside 65%. The flame \"flickered and bowed low… It held on, just.\", so it no longer \"stayed steady\" before the hook asks whether it will hold; \"steady\" is now the eldest holding the lantern steady (p24).",
     "Vote 1 copy: the canon's two options as titles, with a calm, short-and-careful line each. Neither route needs an access version (bible §6 lists only votes 5, 6 and 11).",
     "Rich words: steady, gust and lee (new), with flicker (Part 1's week word) returning, and hush and willing brought back from Chapters 1 and 2. The bible doesn't say whether a returning word counts toward the 3 to 5; with gust added, tonight has three new ones either way. steady and lee are left to come back in Chapters 4 and 5.",
+    "Continuity pass (Chapters 1–3 as one story): (1) Last time now ends \"Hild's question in a pocket,\" so Chapter 2's gift is heard before Chapter 3 uses it. (2) The little brass bell left on the mantel in Chapter 2 now leaves with them at the gate (youngest with the bell; one-child: the eldest carries both), so Hild's safety bell is on the road for Sedgefen later. (3) Rich-word returns already held: flicker and hush (Ch 1→2→3), bedraggled (Ch 1→2), willing (Ch 2→3). (4) Clue chain holds: grandparent understands Ember → Hild does → worn-smooth name Ember won't tell → \"Someone I know\" on the road. (5) Vote 1 and the apples-under-backpack carry through. (6) outline.json is kept: check-chapter.py reads it for each chapter's job list, lead_by_size and fear level. (7) Ch 1's mean pulls (middle dashes / eldest shuffles) stay as written; Ch 2's canon typing (eldest reckless pull / middle timid) starts on Tuesday.",
     "Tool notes: check-chapter.py scores the whole jar default as one paragraph when it looks for speakers, so the default keeps Ember as its only tagged speaker (\"hummed\", not \"sang\"). It can't match the apostrophe in \"Keepers'\" as a place name, so the source lists \"Keepers'\" in allowed_names (all three drafts did this). The picture-book jar pictures name no animal, so they fit whatever favorite a family's jar scene shows."
   ],
   "last_paragraph_unit": [

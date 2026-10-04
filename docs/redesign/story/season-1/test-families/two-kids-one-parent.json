@@ -1,0 +1,85 @@
+{
+  "family_id": "fam_test_two_one_parent",
+  "children": [
+    {
+      "slot": "eldest",
+      "name": "Leo",
+      "nickname": null,
+      "age": 7,
+      "band": "7-9",
+      "rung": "Big",
+      "pronoun": "he",
+      "telling": "chapter",
+      "look": {
+        "skin_tone": "tone 2",
+        "hair": "short",
+        "hair_color": "black",
+        "glasses": false,
+        "freckles": true,
+        "clothes": "hooded cloak",
+        "clothes_color": "red",
+        "extras": [],
+        "mobility": null,
+        "hearing": null,
+        "communication": null,
+        "equipment_words": null
+      },
+      "favorites": {
+        "animal": "owls",
+        "loves": "build things",
+        "worry_shared": null
+      }
+    },
+    {
+      "slot": "youngest",
+      "name": "Ivy",
+      "nickname": null,
+      "age": 4,
+      "band": "3-4",
+      "rung": "Little",
+      "pronoun": "she",
+      "telling": "picture",
+      "look": {
+        "skin_tone": "tone 2",
+        "hair": "puffs",
+        "hair_color": "brown",
+        "glasses": false,
+        "freckles": false,
+        "clothes": "pinafore",
+        "clothes_color": "yellow",
+        "extras": [],
+        "mobility": null,
+        "hearing": null,
+        "communication": null,
+        "equipment_words": null
+      },
+      "favorites": {
+        "animal": "cats",
+        "loves": "sing",
+        "worry_shared": null
+      }
+    }
+  ],
+  "grandparent": {
+    "setup": "nan",
+    "people": [],
+    "story_called": "Nan",
+    "story_name": "Nan"
+  },
+  "parents": {
+    "setup": "one",
+    "called": "Mama",
+    "pronoun": "she"
+  },
+  "pet": null,
+  "faith_on": false,
+  "house_translation": null,
+  "cast_alternates": {},
+  "place_in_season": {
+    "season": 1,
+    "part": 1,
+    "chapter": 1,
+    "turn_slot": "eldest",
+    "lead_slot": "youngest"
+  }
+}

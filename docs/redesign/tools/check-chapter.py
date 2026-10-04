@@ -630,9 +630,18 @@ def run(args):
     md_a, r_a, items_a = renders["A"]
     sections_a, _ = rc_sections(md_a)
 
-    # -- canon text, word for word, as the sample family hears it
-    told = re.sub(r"\s+", " ", " ".join(plain(t) for _, t in items_a))
-    everything = told + " " + re.sub(r"\s+", " ", plain(md_a))
+    # -- canon text, word for word, as the sample family hears it (never the --family under test)
+    if family.get("family_id") != "fam_7f3kq2":
+        try:
+            sample_family = rc.load_json(str(DEFAULT_FAMILY), "sample family")
+            sample_md, sample_r, sample_items = render_all(source, blocks_json, pictures, sample_family, "A")
+        except rc.RenderError as e:
+            rep.fail("canon.text", f"could not render the sample family for the canon check: {e}")
+            sample_md, sample_r, sample_items = md_a, r_a, items_a
+    else:
+        sample_md, sample_r, sample_items = md_a, r_a, items_a
+    told = re.sub(r"\s+", " ", " ".join(plain(t) for _, t in sample_items))
+    everything = told + " " + re.sub(r"\s+", " ", plain(sample_md))
     probs = []
     for cq in source.get("canon_quoted") or []:
         if re.sub(r"\s+", " ", plain(cq)).strip() not in everything:
@@ -643,7 +652,7 @@ def run(args):
             if sent not in told:
                 probs.append(f"canon §8 sentence missing or changed: \"{sent}\"")
         if canon_q:
-            q_now = plain(r_a.fill((source.get("pause_and_ask") or {}).get("question") or "", "pause"))
+            q_now = plain(sample_r.fill((source.get("pause_and_ask") or {}).get("question") or "", "pause"))
             if q_now.strip('"“”') != canon_q:
                 probs.append(f"the Pause & ask question isn't canon §8's: \"{canon_q}\"")
         rep.check("canon.text", probs, f"canon §8's Chapter 1 sample page ({len(page)} sentences) and its Pause & ask "

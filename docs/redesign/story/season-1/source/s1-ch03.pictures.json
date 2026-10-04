@@ -116,7 +116,7 @@
       "n": 2,
       "pinned_to": "p4",
       "roles": [],
-      "text": "\"Please,\" whispered [[block:pic3.small]]. Everyone waited in a hush…and the flame hopped across. The whole lantern glowed like a jar of honey.",
+      "text": "\"Please,\" whispered [[block:pic3.small]]. Everyone waited in a hush\u2026and the flame hopped across. The whole lantern glowed like a jar of honey.",
       "image": {
         "setting": "the cottage hearth",
         "light": "hearth light, and the lantern's gold glow",
@@ -409,10 +409,10 @@
       "n": 5,
       "pinned_to": "p14",
       "roles": [],
-      "text": "[[block:pic3.p13.gp]] Off went everyone, with [[child:eldest]] carrying the lantern as steady as steady.",
+      "text": "[[block:pic3.p13.gp]] The little brass bell came too. [[child:eldest]] carried the lantern as steady as steady.",
       "image": {
         "setting": "the cottage gate, the road running west",
-        "light": "late afternoon, low gold sun",
+        "light": "late afternoon gold",
         "figures": [
           {
             "who": "eldest",
@@ -429,7 +429,7 @@
           {
             "who": "youngest",
             "position": "right",
-            "doing": "walking beside the eldest",
+            "doing": "holding the little brass bell",
             "feeling_shown": "waving back"
           },
           {
@@ -441,17 +441,18 @@
         ],
         "props": [
           "the gate",
-          "a red scarf just cast on"
+          "a red scarf just cast on",
+          "the little brass bell"
         ],
-        "ember": "trotting ahead, tail up like a flag",
+        "ember": "trotting ahead, tail up",
         "framing": "wide",
-        "comfort_in_frame": "the grandparent at the gate behind them",
+        "comfort_in_frame": "grandparent at the gate",
         "figures_by_size": {
           "1": [
             {
               "who": "eldest",
               "position": "center",
-              "doing": "carrying the shut lantern by its ring",
+              "doing": "carrying the lantern and the little brass bell",
               "feeling_shown": "careful steps"
             },
             {
@@ -471,7 +472,7 @@
             {
               "who": "youngest",
               "position": "right",
-              "doing": "walking beside the eldest",
+              "doing": "holding the little brass bell",
               "feeling_shown": "waving back"
             },
             {
@@ -503,7 +504,7 @@
             {
               "who": "youngest",
               "position": "right",
-              "doing": "walking beside the eldest",
+              "doing": "holding the little brass bell",
               "feeling_shown": "waving back"
             },
             {
@@ -1198,13 +1199,13 @@
   ],
   "flags_for_jon": [
     "No scene_art_notes exist for Part 1 (the part sheet has no such field), so the pictures' look comes from part-01's \"place\" line and the master: honey-gold hearth light indoors, low gold then orange sun on the road, then night blue with stars and the lantern's tiny blue glow. Suggest prompt 1c add a scene_art_notes field so all five Part 1 chapters draw from one note.",
-    "Canon §8's picture-book layout (N2) shows a \"Last time\" line on the picture-book page. 1e's schema has no field for it and the first picture must start with the legend slot, so no \"Last time\" line is in the picture text; suggest the app shows the master's opening_block.last_time above picture 1, as the N2 layout does.",
+    "Canon \u00a78's picture-book layout (N2) shows a \"Last time\" line on the picture-book page. 1e's schema has no field for it and the first picture must start with the legend slot, so no \"Last time\" line is in the picture text; suggest the app shows the master's opening_block.last_time above picture 1, as the N2 layout does.",
     "Kit wording: 1e says the \"For the youngest\" prompt sits at the youngest's act picture, but the schema nests it in pause_and_ask_simple with the Pause & ask picture's number (and the checker wants that). Kept as the schema. The talk prompt (\"What color is the little flame now?\") answers the same at pictures 8 and 9, since the flame is a blue bead in both.",
     "The master marks two youngest acts: \"Please\" as the flame is given (p3) and \"Big stone!\" at the crisis (p25). The youngest_act role goes to \"Big stone!\" (picture 9, p25), the act that changes what happens; \"Please\" has its own picture (2). The key act is the eldest's, so the checker confirms this pin by judgment.",
     "Simplified for one speaker a picture and four sentences at most. The eldest's middle way now comes before the youngest's act, in picture 8, in short words (\"The answer came: 'Rushing on is silly. Stopping is brave.'\"), so the reasoning comes before the deed. Picture 11 is the lantern set down, the wall (the middle child helps; the youngest is asleep) and Ember's clue as a friendly one (\"Someone I know walked this road tonight,\" with a happy swish of her tail). The last picture now opens on the warm anchor from the master, the grandparent knitting \"by a fire that stayed awake\", then the youngest asleep in Ember's tail and the canon's hook, so a 3-year-old hearing only this telling ends on home and sleep, not on someone walking the road. Left out of the words (kept in the master): Ember's fib-sneeze, the old law of the road, \"That is my tail, and I should like it back\", \"Who?\" and \"Sleep now.\"",
     "The favorite-animal slot in the jar default (jar.p3) is neither named in picture 6's words nor drawn, so a family's own favorite never contradicts the picture. Drawing a family's favorite would need a Tier C picture.",
     "Fire and faces: the children stand a good step back on the rug in pictures 1 and 2, with the grandparent nearest the fire and only the grandparent's hands near the hopping flame (framed middle, not close); the lantern's little door is shut in every picture; the names are read on the shut lantern standing on the table (picture 4); the eldest holds the lantern out by its ring handle, away from the body (picture 7); no picture names a child's clothes.",
     "Figures by family size are now data (image.figures_by_size for one, two and four children), and check-chapter.py tests every list for every family size.",
-    "For the variants step (1f): pic3.p26 (\"I'll help… Lantern up!\") and pic3.small (\"whispered\") have no access versions. The master's own gesture block (ch3.p26) is too long for the 15-word cap, so pic3.p26 needs signs and talker versions of its own. The two picture blocks no picture uses now (pic3.p1.gp and pic3.p22b) were removed from s1-ch03.blocks.json, since picture 9 uses the master's ch3.p22b, which has the access versions."
+    "For the variants step (1f): pic3.p26 (\"I'll help\u2026 Lantern up!\") and pic3.small (\"whispered\") have no access versions. The master's own gesture block (ch3.p26) is too long for the 15-word cap, so pic3.p26 needs signs and talker versions of its own. The two picture blocks no picture uses now (pic3.p1.gp and pic3.p22b) were removed from s1-ch03.blocks.json, since picture 9 uses the master's ch3.p22b, which has the access versions."
   ]
 }

@@ -1,0 +1,265 @@
+---
+id: s1-ch01
+season: 1
+part: 1
+chapter: 1
+title: The Fox at the Window
+tag: Brave
+lead: Ivy
+---
+
+<!--
+Rendered by docs/redesign/tools/render-chapter.py from s1-ch01.json
+for family fam_test_two_one_parent, vote route A. Do not edit by hand: change the
+source, blocks or pictures JSON and render again.
+-->
+
+## Chapter-book telling
+
+The lights of Candlemere were going out, one by one, and nobody knew why. Tonight Ivy watched from the window as the lamp over the Moot Hall door shrank to the size of a seed, and went out. Now the only light left in the whole village was Nan's fire, crackling behind her. Then something tapped on the glass. *Tap. Tap. Tap.*
+
+Ivy pulled back the curtain. On the sill sat a red fox, wet to the ears, with a leaf stuck to one of them. "Good evening," said the fox. "I'm so sorry to bother you."
+
+Leo came to stand beside her, and leaned close to the glass, his freckled nose almost touching it. "Foxes don't talk," he said.
+
+"This one does," said the fox. "And she is very cold."
+
+Ivy looked back. "Nan, she's cold!"
+
+Nan was already smiling at the fox, and she nodded.
+
+"Come in, fox," said Ivy.
+
+Leo lifted the latch, and in she came, and shook herself dry all over the hearth-rug, and all over Nan's slippers.
+
+Nan looked at the fox for a long moment, the way you look at an old friend. "Well," she said. "You've got your grandmother's tail."
+
+"Everyone says that," said the fox. "My name is Ember. And the beacon on Wardlow has gone out."
+
+Ivy looked at Leo. Leo looked at Ember. And that is how it began.
+
+For a moment nobody said a word, and a hush fell over the cottage. The fox dripped on the rug. So did Nan's slippers.
+
+Ember turned round three times in front of the fire and spread out her tail to dry. It was a very bedraggled tail, all drips and droops. "Do mind my magnificent tail," she said. Soon she began to steam gently, like a pudding.
+
+"You're steaming," said Leo.
+
+"I am not steaming," said Ember. Then her ears went flat, and she sneezed, because Ember could never fib without sneezing. "Very well. I am steaming magnificently."
+
+Then Ember's tummy went *rrrumble*. "That was my tummy," said Ember with dignity. "A very honest tummy."
+
+"Food first," said Nan. "Questions after. What does a cold fox like to eat?"
+
+"Sausages," said Ember at once. "Or cheese rinds." She thought about it. "Sausages."
+
+"We haven't got any sausages," said Leo.
+
+"Then I shall dream about them," said Ember.
+
+There was a cheese rind on the pantry shelf. But the pantry candle had flickered low that afternoon, like all the others, and gone *pfft*. Now the pantry was as dark as the inside of a boot.
+
+Ember shuffled a little closer to the fire. Leo was already jumping up to dash straight in without looking. But Ivy spoke first: "I'll help!"
+
+Ivy's tummy gave a wobble, but Candlemere had an old saying for dim places. So Ivy held an invisible lantern up high and whispered it: "Lantern up!"
+
+Nan waited in the pantry doorway, the way grown-ups wait for someone they know can do it. Back came Ivy with the rind in both hands.
+
+The bedraggled fox ate it in one gulp. Then she licked her whiskers and bowed, rather grandly. "Thank you," she said. "That was the finest cheese rind in the whole Westering."
+
+"I will not ask for another," said Ember. Then she gazed at the pantry door for a long, hopeful while.
+
+[[Pause & ask]]
+
+"How can a faraway fire make our lamps go out?" asked Leo.
+
+Ember sat up very straight. "All the fires in the Westering are one family," she said, "and the beacon on Wardlow is their grandmother. When she went out, they all grew tired and sad. And one by one, they began to fall asleep."
+
+"Poor fires," whispered Ivy, and laid a hand on the fox's warm side.
+
+Nan shook her head. "Not this one," she said. "It has never once gone out."
+
+Down below, the mere lay black and still. Once it had held every lit window in Candlemere upside down. Tonight it held only one: Nan's window.
+
+Leo counted the dark windows, one finger for each: the mill, the bakehouse, the Moot Hall. Soon there were no fingers left.
+
+"One, two, three, four, lots," said Ember sadly.
+
+"Lots isn't a number," said Leo.
+
+"It is a very large number," said Ember, "and it gets larger every night."
+
+Then Leo noticed something: Nan had understood every word the fox said.
+
+"You can understand Ember too," said Leo.
+
+Nan only smiled. "I've known a fox or two," she said, and put another log on the fire.
+
+"What happens if nobody lights the beacon again?" asked Leo.
+
+Nan looked into the fire for a long while. "Then one night, this fire will grow tired too," she said. "But not tonight."
+
+On the mantel stood the note Mama had left when she went over the fells with the flocks. Leo read it out loud: "Home by the longest night. Keep warm, and look after each other."
+
+Ember's ears went up. "The longest night," she said softly. "That is Beacon Night. That is when the children of Candlemere carried the flame up Wardlow."
+
+Leo sat up very straight. Children had carried the flame!
+
+Just then the fire gave a flicker, low and blue, like a candle in a draft. Nan didn't hurry. She tucked the coals under their blanket of ash, and everyone said the banking words with her: "Sleep low, stay warm, wake bright."
+
+Ivy was loudest of all on the very last word. Then Nan thanked the fire, the way you thank a friend, and it settled down like a cat on a cushion.
+
+That night nobody went up to bed. Nan spread a quilt on the hearth-rug, and everyone slept by the fire. Ember curled round Ivy like a warm red scarf. In the hush, Leo was the last to close his eyes. Somebody would have to carry a light all the way to Wardlow. But who?
+
+## Picture-book telling
+
+One by one, the lights of Candlemere were going out. Soon the only light left was Nan's fire. Then something tapped on the glass: *tap, tap, tap.*
+
+Ivy pulled back the curtain, and there sat a wet red fox. "Good evening," said the fox. "I'm so sorry to bother you."
+
+Ivy looked back. "Nan, the fox is cold!" Nan was already smiling at the fox, and she nodded.
+
+"Come in, fox," said Ivy. Then Leo lifted the latch. In came the fox, and shook dry all over the hearth-rug.
+
+"My name is Ember," said the fox. "And the beacon on Wardlow has gone out." Then Ember spread her magnificent tail by the fire to dry.
+
+Then Ember's tummy went *rrrumble*. There was a cheese rind in the pantry. But the pantry candle had given one last flicker and gone out.
+
+The pantry was as dark as the inside of a boot. "I'll help!" said Ivy, with a wobbly tummy. Nan waited at the door. Then Ivy held an invisible lantern up high: "Lantern up!"
+
+Back came Ivy with the rind in both hands. Ember ate it in one gulp. "I will not ask for another," said Ember.
+
+"All the fires are one family," said Ember, "and they are falling asleep." Leo counted the dark windows, one finger for each. "One, two, three, four, lots," said Ember.
+
+Leo noticed that Nan could understand Ember. Mama's note on the mantel said, "Home by the longest night."
+
+Then the fire gave a flicker, low and blue. Everyone joined in with the old banking words: "Sleep low, stay warm, wake bright." And the fire settled down like a cat on a cushion.
+
+Nan spread a quilt on the hearth-rug, and everyone slept by the fire. Ember curled round Ivy like a warm red scarf. Somebody would have to carry a light all the way to Wardlow. But who?
+
+## Pause & ask
+
+**Question:** "Ivy let a cold, wet fox into the house. Why do you think she did?"
+
+**Answers first:** Ivy
+
+**If they're stuck:** "What would you say to a fox who was cold and wet?" · "When has somebody let you in out of the cold?"
+
+**For the youngest (Ivy):** "What did Ivy bring the fox?" · Do it: "Show me how Ivy held up the invisible lantern."
+
+**Stretch:** "Why do you think Nan wanted the fox fed before any questions?"
+
+**For the grown-up:** Whatever they say, say it back a little longer: 'Yes, she was scared, and she went anyway.' There's no wrong answer.
+
+**Picture-book question (picture 8):** "Why do you think Ivy let the cold fox in?"
+
+**Picture-book, for the youngest:** "What did Ivy bring the fox?" · Do it: "Show me how Ivy held up the invisible lantern."
+
+## Last page
+
+**The end of Chapter 1**
+
+**Why do you think…?** Why do you think the fox tapped on this window, and not on another one? *Ask now, or save it for breakfast.*
+
+**What happened:** Ivy let a cold fox in from the dark. Then, with a wobbly tummy, Ivy went into the dim pantry to fetch the fox some supper.
+
+Fire banked. Sleep low, stay warm, wake bright.
+
+**Next time:** Ch. 2 · I'll Help!
+
+**For the morning**
+
+- Leo: Spot a job that needs doing, ask your grown-up "Can I help with that?", and when they say yes, do all of it.
+- Ivy: When a grown-up needs something fetched, say "I'll help!" first.
+- Tell it back: At breakfast, ask Ivy to tell a grown-up who loves you how the fox came in out of the cold.
+
+## For the grown-up
+
+- **Tag:** Brave · between timid and reckless
+- **Fear level:** 2 (The lamps go out one by one, and the grandparent's fire gives a low blue flicker (the flame going out, fear scale 2). It is banked at once with the old words and settles like a cat on a cushion, and the chapter ends with everyone asleep by it. The tap at the dark window turns out to be a polite, wet fox, and the dim pantry is fetched from with the grandparent waiting in the doorway.)
+- **Echo:** Odyssey 1: the stranger at the door, welcomed before any questions (shape). As in the opening of the Odyssey, the stranger is let in, dried by the fire and fed before anyone asks for her news: "Food first. Questions after."
+- **Rich words:** hush (everyday), p12, p46; bedraggled (everyday), p13, p25; flicker (everyday), p21, p44
+- **Join-in:** Sleep low, stay warm, wake bright. (p44)
+- **Your line** (for Leo): Home by the longest night. Keep warm, and look after each other. (p41)
+- **Big-print words:** Tap. Tap. Tap. · Sausages. · Lots isn't a number
+- **Modeled behavior:** Lantern up! Gesture: An invisible lantern held up high, then one step forward (the Little form: the lantern held up high), after the lead says "I'll help!" first. (lead, p23)
+- **Key act:** Asks the grandparent first, then says "Come in, fox," and the cold fox is let in from the dark. (youngest, p7)
+- **Laugh:** "Very well. I am steaming magnificently." (p15)
+- **Sound words:** Tap, Rrrumble, Pfft
+- **Hook:** Somebody would have to carry a light all the way to Wardlow. But who?
+- **In real life:** In real life, only grown-ups carry a flame. In real life, we never let in, feed, touch or go off with an animal we don't know, and we ask a grown-up before we pat one we do know. In real life, we tell our grown-ups about every new friend, and a good friend never asks us to keep a secret from them.
+
+## Vote
+
+No vote at the end of this chapter.
+
+This rendering follows route A; no paragraph in it depends on the route.
+
+## Remember when
+
+None in this chapter.
+
+## Pictures
+
+- **1** · pinned to p1 · roles: none · setting: the cottage window at night, over the still mere and dark cottages · light: hearth glow behind; the Moot Hall lamp a tiny seed · figures: lead: youngest (Ivy), center, at the window, hands on the sill, very still, head tilted; grandparent, right, by the hearth, knitting, calm · props: the Moot Hall lamp · ember: just one small wet red ear at the corner of the glass · framing: wide · comfort in frame: the grandparent close by
+- **2** · pinned to p2 · roles: none · setting: the low window from inside, the curtain pulled back · light: the hearth fire, low and orange; the window dark blue · figures: lead: youngest (Ivy), left, holding the curtain open with both hands, mouth a round O, eyebrows up · props: the curtain, a leaf stuck to one of the fox's ears · ember: sitting very politely on the sill outside, wet to the ears, one paw lifted in greeting · framing: close · comfort in frame: the hearth glow warm on the child
+- **3** · pinned to p5 · roles: none · setting: the cottage room, window left, hearth right · light: the hearth fire, low and orange; the window dark blue · figures: eldest (Leo), left, beside the lead, watching the fox; lead: youngest (Ivy), center, looking back at the grandparent, eyebrows asking; grandparent, right, nodding, smiling at the fox · props: the window · ember: on the sill outside, dripping, ears drooping · framing: wide · comfort in frame: the grandparent's nod
+- **4** · pinned to p7 · roles: youngest_act · setting: the open window and the hearth-rug · light: the hearth fire, low and orange; the window dark blue · figures: eldest (Leo), left, lifting the latch, smiling; lead: youngest (Ivy), center, one hand out, welcoming the fox, chin up; grandparent, back, watching, smiling · props: the latch, the hearth-rug · ember: mid-shake on the hearth-rug, fur puffed out, drips flying · framing: middle · comfort in frame: the grandparent close behind
+- **5** · pinned to p10 · roles: none · setting: the hearth-rug, a step back from the hearth · light: the hearth fire, low and orange · figures: eldest (Leo), left, sitting, listening hard; lead: youngest (Ivy), center, cross-legged, leaning in; grandparent, right, in the chair nearest the fire, leaning in to listen, calm · props: steam rising from the fox's tail · ember: sitting tall between the children and the fire, damp tail spread to dry · framing: wide · comfort in frame: everyone close on the rug
+- **6** · pinned to p21 · roles: none · setting: the hearth-rug, with the pantry door open at the back · light: firelight on the rug; the pantry doorway grey and dim · figures: lead: youngest (Ivy), left, looking toward the pantry door, one hand on tummy; grandparent, right, smiling at the rumble, kind, amused eyes · props: the open pantry door, a cold, unlit candle stub on the pantry shelf · ember: looking down at her own rumbling tummy with great dignity, ears up · framing: middle · comfort in frame: the grandparent close by, the fire warm
+- **7** · pinned to p23 · roles: none · setting: the pantry doorway, the dim shelves inside · light: firelight from behind; the pantry grey, not black · figures: grandparent, left, standing in the doorway, waiting, smiling, sure; lead: youngest (Ivy), center, on the threshold, one empty hand held high, as if holding a lantern, knees a little bent, a small brave frown · props: the pantry doorway, a cheese rind on the shelf · ember: sitting just behind the child, nose lifted hopefully · framing: middle · comfort in frame: the grandparent right there in the doorway
+- **8** · pinned to p26 · roles: pause_and_ask · setting: the hearth-rug by the pantry door · light: the hearth fire, low and orange; the window dark blue · figures: lead: youngest (Ivy), left, hands open and empty after giving the rind, proud grin; grandparent, back, in the pantry doorway, watching, smiling · props: the pantry door, ajar · ember: bowing rather grandly, one eye still on the pantry door · framing: middle · comfort in frame: the firelight on them all
+- **9** · pinned to p33 · roles: none · setting: the low window: the dark village and the still mere below · light: hearth glow behind; the cottage's lit window reflected in the mere, square and framed · figures: eldest (Leo), left, counting on fingers at the glass, puzzled frown; lead: youngest (Ivy), center, one hand on the fox's warm side, gentle · props: dark cottages · ember: front paws on the sill, counting along, ears a little flat · framing: middle · comfort in frame: a hand on Ember; the fire behind
+- **10** · pinned to p41 · roles: none · setting: the hearth and the mantel · light: firelight brightening as a new log catches · figures: eldest (Leo), left, by the mantel, holding the parents' folded note, eyebrows up, noticing; grandparent, right, by the fire, putting another log on, a small, secret smile · props: a folded note with no readable words, a log · ember: sitting beside the grandparent, head tilted, like an old friend · framing: middle · comfort in frame: the grandparent's smile, the fire growing
+- **11** · pinned to p44 · roles: none · setting: the hearth, the children on the rug a step back · light: the fire dipping blue, then warm orange · figures: grandparent, left, nearest the fire, banking the coals with the shovel, calm; eldest (Leo), center, saying the words, steady; lead: youngest (Ivy), right, saying them loudest, mouth wide · props: the hearth shovel · ember: ears forward, watching the flame settle · framing: middle · comfort in frame: everyone together, the grandparent between them and the fire
+- **12** · pinned to p46 · roles: comfort_final · setting: the inglenook at night, a quilt on the rug well back from the fire · light: the banked fire, low and golden · figures: eldest (Leo), left, eyes just closing, peaceful; lead: youngest (Ivy), right, asleep, smiling; grandparent, back, in the chair, dozing under a shawl, content · props: the quilt · ember: curled round the lead like a red scarf, tail across the quilt · framing: wide · comfort in frame: every child asleep together on one quilt
+
+## Defaults
+
+None: this chapter has no Tier C slot with a default.
+
+## Flags for Jon
+
+- (chapter) Pause & ask placement (kit vs canon). Canon §8's sample page puts the Pause & ask straight after the latch paragraph, about 15% of the way into a full chapter. Checklist item 7 needs 35% to 65%, so in the full chapter it follows the cheese-rind scene (after p26, 55%). The question is canon §8's, word for word. The M9 and O5 sample page can still show it where the canon puts it; please rule on which the sample shows.
+- (chapter) "Alfie pushed his glasses up his nose." is kept word for word (kit 1d: canon text word for word), so look1.1's options are whole sentences, one for every avatar value. Kit 1f wants a look to be a phrase with no subject, and kit 5.6's own example rewrites this canon line, which check-chapter.py's canon.text test fails. Canon wins here. Families of one and two children get the ordinary phrase form (look1.2).
+- (chapter) "Lantern up!" in Chapter 1 (part sheet flag 2). The canon never says where the phrase comes from, so it is written as an old Candlemere saying for dim places that the lead already knows ("But Candlemere had an old saying for dim places."). No grown-up teaches it on the spot, so the grandparent never turns mentor and the phrase belongs to the child. It is used on the Brave Little rung's own example ("goes into a dim room to fetch something while you wait at the door"). Children under 5 use the Little gesture; 5 and up add the step forward. New detail, no canon change; please confirm.
+- (chapter) The fire's blue flicker, banked with the old words (the join-in). The grandparent tucks the coals, everyone says the banking words together, the lead is loudest on the last word, and the grandparent thanks the fire "the way you thank a friend". This seeds Grandma's trick that the middle child remembers in Chapter 4 (out of the wind, the banking words, a thank-you) and canon §1's rule that a thank-you makes a flame stand taller. The stakes stay on the fire, never on the grandparent.
+- (chapter) New details inside the beat, no canon change: "Food first. Questions after." (the guest-law echo); the parents' note reads "Home by the longest night. Keep warm, and look after each other." (the eldest's line; none-set families read "the note from home"); the mere holding only the grandparent's window; the grandparent's "I've known a fox or two" when the eldest notices the clue; the eldest learning that children once carried the flame (sets up Chapter 2); everyone sleeping on a quilt on the hearth-rug.
+- (chapter) Ending. The last paragraph shows every child asleep together by the fire on the grandparent's quilt, with Ember curled round the lead, and closes on the goal hook ("Somebody would have to carry a light all the way to Wardlow. But who?"), which Chapter 2 opens on.
+- (chapter) No favorites line in Chapter 1 (kit open item 26 is still unanswered).
+- (chapter) Tool note: check-chapter.py's name_repetition test reads canon's sound word *Tap. Tap. Tap.* in the one-child version as a name said three times. As the kit writer did, one_child_she_version writes it "*tap. tap. tap.*" in that field only; the chapter text and every block keep canon's capitals. Suggest the checker skip a chapter's own sound_words.
+- (chapter) The mean made visible (a Should on a Monday). One line shows both pulls at the dim pantry door: the middle child jumps up to dash in without looking, the eldest shuffles closer to the fire, and the lead speaks first. It was the other way round in the first draft; it is flipped here because canon fixes Hugh as the rusher and Alfie as the timid one in Ch 2 and Ch 5, and Ch 1 is where canon leaves it free (bible 4.1, nobody is typecast). Nobody is mocked. One child: Ember shuffles, and the child feels the dash and stops. Two children: Ember takes the shuffle and the eldest the dash.
+- (chapter) Ember can't fib (canon §1), so every line of hers is either true or caught. "I am not steaming" now gets the flat ears and the sneeze, with the one line that tells a new listener why ("because Ember could never fib without sneezing"), and she owns it: "Very well. I am steaming magnificently." That is tonight's named laugh. The tummy rumble is owned ("a very honest tummy"), "I'm not fussy" is gone, and "I couldn't possibly have another" is now "I will not ask for another", which is true while she gazes at the pantry. Ch 1 now holds Ember's first fib-sneeze; Ch 3's ("I wasn't worried at all") is her second.
+- (chapter) "Then I shall be very brave about it" (having no sausages) is now "Then I shall dream about them", so the week's strength is never tied to going without food.
+- (chapter) Two grandparents: only old fire-carriers understand Ember (canon §1), and Ch 3 scratches only the first grandparent's name on the lantern. So in the "two" versions only the first grandparent looks at Ember like an old friend, answers her, and is the one the eldest notices understanding her; both grandparents still feed her, wait at the pantry and bank the fire. If you rule that both carried fire, the canon and Ch 3's lantern names change to match.
+- (chapter) A "remembered" family (a grandparent who has died). Canon §1's 3-year-old line has the beacon as the fires' "grandmother" who "went out", leaving them "tired and sad" until they "fall asleep", and in the same chapter the family hears what the remembered grandparent "always said". For a grieving 3-year-old that can land as loss. The line stays word for word for every other setup; the "remembered" version of ch1.p28.gp says the beacon is "the oldest fire of all" and that, since nobody has fed it, the others have grown tired and begun to doze, and ch1.p29.gp's "remembered" version says the fire will "doze off" rather than "grow tired". Please confirm the reviewed version, or confirm canon's line for every setup.
+- (chapter) "Crackling behind her" (p1, canon §8, word for word). When the lead is a "she", "her" could be heard as the grandparent. The canon's own sample (Clara) is that case, so the line stays until you say otherwise; the fix would be a pronoun block where the lead's "she" version names the grandparent's fire "behind the window seat" or similar. Separately, p4's "And she is very cold" now sits in a pronoun block keyed to whoever spoke just before (the eldest in families of one and two, the middle child in three and four): when that child is a "she", the fox says "And this fox is very cold", as the kit's pronoun rule asks. The sample family hears canon's words.
+- (chapter) Stretch: "Why do you think the grandparent wanted the fox fed before any questions?" (the grandparent's own "Food first. Questions after.") The first draft asked why the grandparent "fed the fox", but the lead fetched and gave the rind; the grandparent only asked what a cold fox likes to eat.
+- (chapter) For the youngest: now "What did the lead bring the fox?" and "Show me how the lead held up the invisible lantern." (the week's Little gesture, and calm before lights-out), both answerable from the Pause & ask picture (8), where the youngest has just given the rind. The first draft asked where the fox shook herself dry, which is in picture 4, about nineteen paragraphs earlier. The same recall lag touches the main question (it asks about letting the fox in, p7, at p26), which is one more reason to weigh canon §8's placement in your ruling on the Pause & ask position (flag 1).
+- (chapter) Bible §2's fixed "For the grown-up" line reads "Yes, she was scared, and she went anyway." It is printed word for word in every chapter (the checker requires it), so on a night the question is about a boy the parent says "she", and tonight's question is about welcoming a cold fox rather than fear. Suggest either a slot ("Yes, he or she (by the lead's pronoun) was scared, and did it anyway") or a neutral line ("Whatever they say, say it back a little longer, adding a feeling word. There's no wrong answer."). This is a bible Must, so it is unchanged here; it applies to Ch 2 and Ch 3 too.
+- (chapter) Fear level is now 2, not 1: the fear scale lists "the flame going out" as level 2, and three lights go out or dip tonight, ending with the hearth's blue flicker. It turns at once and the chapter ends warm, so it passes at 2.
+- (chapter) Big-print words are now "Tap. Tap. Tap.", "Sausages." and "Lots isn't a number" (the counting child's own line, which is the Kindergartner's in a family of three), each in the text exactly as printed (the text has "Lots isn't a number," with a comma, so the big-print item carries no stop). "Come in, fox." is the youngest's key act and is left to the youngest.
+- (chapter) In real life lines: the flame line (children carry the flame up Wardlow in tonight's talk), the animal line, now covering feeding (the cheese rind) and patting a known animal, and the part sheet's friend line (a talking fox most grown-ups can't understand).
+- (chapter) Job list: this chapter is now tested against story/season-1/outline.json, the first run of prompt 1b for Season 1 (Chapters 1 to 3).
+- (chapter) Tool note (render-chapter.py): "Your line" and the big-print words are listed only under For the grown-up, with a paragraph id ("(p41)"), and the rendered chapter text neither numbers paragraphs nor marks those lines, so a parent can't see where to hand the reading over (bible: "The page marks it"). Suggest the renderer tag the line in the chapter-book text (a "Your line" tag before the sentence, bold for big-print words) or print paragraph ids. Not changed in this chapter pass; it touches every chapter.
+- (chapter) Counting along. Tonight's count is Ember's refrain "One, two, three, four, lots", real numbers a listener can count with; the counting child's fingers run out on the dark windows, which is the joke. The bible's "Alfie's counts are real numbers" Should is not yet met in Ch 2 (the apples counted silently before "Seven") or Ch 3 (the cows get no number); those fixes belong to those chapters.
+- (pictures) Left out of the picture-book telling to fit 12 pictures, four sentences a picture and 15 words a sentence: the "Foxes don't talk" exchange, "You've got your grandmother's tail", the steaming laugh and Ember's first sneeze, "Food first. Questions after." as a line (the echo stays as a shape), the pull at the pantry door (a Monday Should in the master), "Lots isn't a number", the grandparent's "not tonight" lines, and Beacon Night (children once carried the flame up Wardlow).
+- (pictures) Put back in the checker pass: the parents' note (picture 10, through the parents block pic1.note: "Home by the longest night."), so a 3-year-old hearing only this telling knows where Mom and Dad are; the clue is now one short line in the same picture (pic1.clue.gp). The grandparent waiting at the pantry door is in picture 7's words (pic1.wait.gp), which is the Brave Little rung's own example.
+- (pictures) "Grandma, the fox is cold!" (the reviewed picture block pic1.p5.gp) in place of the canon's "Grandma, she's cold!". The canon line is word for word in the master, where canon text wins. Canon section 8 holds no picture-book text for Chapter 1, so here the kit's Ember-pronoun rule applies: the lead's name is in the sentence before, so the fox is named.
+- (pictures) Rich word: "flicker", the Part 1 week word that goes home on the fridge card, rather than the master's "hush" or "bedraggled", so neither of those appears in this telling.
+- (pictures) Figures by family size are now data: each group picture has image.figures_by_size for one, two and four children, and render-chapter.py draws the list for the family's size, with "lead" turned into its child. With one child, the latch-lifter and the welcomer are the same child and appear once (picture 4); picture 9's counter is whoever ch1.asker names (the eldest in families of one and two); every child, middle2 included, is in pictures 3, 4, 5, 11 and 12. check-chapter.py tests every list for every family size (pictures.figures). Prompts 1e and 7b state the rule.
+- (pictures) Access. "Come in, fox" uses the master's access block ch1.p7, so signing and talker children get their own words, and "Lantern up!" is quoted with no speech verb. "'I'll help!' said" with the lead's name follows the master's p22, which has no access versions either; 1f may want signing and talker versions of both.
+- (pictures) Pins that carry a neighbor's text: picture 4 (p7) also carries p8 (the latch and the shake), picture 6 (p21) carries p16 (the rumble), picture 9 (p33) carries Ember's p28 line, and picture 10 (p41) carries p36 (the clue).
+- (pictures) Fire and faces: the children sit a good step back from the hearth in pictures 5, 11 and 12, with the grandparent nearest the fire, and picture 11 is framed middle, not close. Picture 9's light is the cottage's lit window reflected in the still mere, square and framed, never a lone light on dark water.
+- (pictures) No clash between the kit and the canon on story facts in this telling.
+- (blocks) look1.1 options are whole sentences so the canon's glasses sentence stays word for word (see the chapter flags). Its "none" option is now the plain sentence "(the middle child) leaned in close to the glass.", which render-chapter.py uses whenever no touch is placed, so p3 always names the middle child before "Foxes don't talk," whatever the look resolves to or the two-touch cap does. The plain "leaned in close" options for values that give no likeness (short hair, a pinafore…) are gone, so they no longer use up a touch.
+- (blocks) one_child_she_version is rendered by render-chapter.py's own code for a one-child 'she' family (eldest band 7-9, grandparent 'Grandma', two parents), named with the checker's placeholder (now "Tamsin", not a common noun), with the canon sound word written "*tap. tap. tap.*" in this field only (see the chapter's tool note).
+- (blocks) Picture blocks (pic1.*) carry the grandparent's and the latch-lifter's lines, the grandparent waiting at the pantry door (pic1.wait.gp), the clue as one short line (pic1.clue.gp) and the parents' note (pic1.note) in the picture-book telling.
+- (blocks) New blocks: ch1.p4 (the fox's "she" named as "this fox" when the child who spoke before her is a "she"), and ch1.p28.gp (a reviewed "remembered" version of Ember's beacon line; canon's words for every other setup).
+
+## Packet card
+
+- **Sentence average 8.5 words (Should 9 to 14).** Kept. Canon §8's sample page is short-sentenced by design, and Ember's jokes are short; the new lines (p15, p16) lengthen it a little.
+- **Paragraphs over four sentences: p1 and p46.** p1 is canon §8, word for word. p46 is the goodnight and the hook, which the kit fixes as its last two sentences; every child is named in it, so it stays whole. p18 is now four sentences.
+- **Narration "you" (bible §3: two at most).** Now two: canon's "the way you look at an old friend" (p9) and "the way you thank a friend" (p45). p24 now reads "the way grown-ups wait for someone they know can do it".
+- **A 3-4-year-old only child.** In the one-child version that child asks "How can a faraway fire make our lamps go out?" (ten words; Should: eight or fewer) and holds the eldest's reading line. Proposed: the app offers "Your line" only to a child in the 5-6 or 7-9 band, so a 3-year-old only child hears the grown-up read the note; the question stays as it is, since the canon asks it of the eldest.
+- **Four-sentence pictures (Should: two at most).** Two: picture 7 (the grandparent waiting at the pantry door is back in the words) and picture 12 (the goodnight and the hook). Picture 9 is three.

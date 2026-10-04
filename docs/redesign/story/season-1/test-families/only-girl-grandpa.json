@@ -1,0 +1,62 @@
+{
+  "family_id": "fam_test_only_girl",
+  "children": [
+    {
+      "slot": "eldest",
+      "name": "Mira",
+      "nickname": null,
+      "age": 6,
+      "band": "5-6",
+      "rung": "Middle",
+      "pronoun": "she",
+      "telling": "chapter",
+      "look": {
+        "skin_tone": "tone 2",
+        "hair": "braids",
+        "hair_color": "brown",
+        "glasses": true,
+        "freckles": false,
+        "clothes": "hooded cloak",
+        "clothes_color": "blue",
+        "extras": [],
+        "mobility": null,
+        "hearing": null,
+        "communication": null,
+        "equipment_words": null
+      },
+      "favorites": {
+        "animal": "hares",
+        "loves": "draw",
+        "worry_shared": null
+      }
+    }
+  ],
+  "grandparent": {
+    "setup": "one",
+    "people": [
+      {
+        "called": "Grandpa",
+        "name": "Joe",
+        "pronoun": "he"
+      }
+    ],
+    "story_called": "Grandpa",
+    "story_name": "Grandpa Joe"
+  },
+  "parents": {
+    "setup": "none_set",
+    "called": null,
+    "pronoun": null
+  },
+  "pet": null,
+  "faith_on": false,
+  "house_translation": null,
+  "cast_alternates": {},
+  "place_in_season": {
+    "season": 1,
+    "part": 1,
+    "chapter": 1,
+    "turn_slot": "eldest",
+    "lead_slot": "eldest"
+  }
+}

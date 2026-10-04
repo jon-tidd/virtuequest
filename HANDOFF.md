@@ -36,20 +36,19 @@ Grit & Grace is the redesign of Virtue Forge: nightly bedtime adventures starrin
 
 ## What was in the middle
 
-Step 3's last three pieces. The workflow that ran them is saved at `docs/redesign/tools/workflows/grit-grace-season1-drafts-wf_c9ce36e5-758.js` (its run can't be resumed on another machine; use it as the recipe).
+**Done on the MacBook (4 Oct 2026).** Continuity pass, test families, review packet, and private renders.
 
-1. **Continuity pass over Chapters 1–3.** Each chapter was revised on its own against the safety check and two critics (`docs/redesign/story/season-1/review-issues.json`, 77 findings). The pass that re-reads all three as one story had not run. It should: confirm each chapter's last paragraph flows into the next, facts and names agree, rich words come back within Part 1, the clue and Vote 1 carry through, then re-render and re-check. It should also decide whether `season-1/outline.json` is used by the tools or removed.
-2. **Test families.** Render Chapter 1 for three very different families (an only child who is a girl of 6 with glasses, a grandfather, no parents set; three children with a girl as eldest; two children, one parent, no grandparent set) into `season-1/test-families/`, run the checker, and fix whatever the slot system gets wrong.
-3. **Review packet for Jon:** `docs/redesign/story/season-1/README.md` (what to read, a checklist, where the classical engine shows per chapter, the open questions, how to leave notes).
+1. **Continuity pass over Chapters 1–3** — done. Bell leaves with them; Ch 3 last-time names Hild's pocket question; rich words / clues / Vote 1 checked; `outline.json` kept (checker reads it). All three pass `check-chapter.py` on the sample family.
+2. **Test families** — done under `docs/redesign/story/season-1/test-families/`. Checker fix: `canon.text` always verifies against the sample family, not the family under test.
+3. **Review packet** — `docs/redesign/story/season-1/README.md`.
 
 ## Next steps, in order
 
-1. Finish the three items above. Commit.
-2. Render Jon's private copy of Chapters 1–3 into `docs/redesign/private/season-1/` with `private/family-profile.json` (see "Mac-only files"). Never commit it.
-3. First voice milestone, with Jon: follow `docs/redesign/voice/README.md`. He needs an ElevenLabs Starter account and key in `.env.local`, with `STORY_CONTENT_DIR=docs/redesign/private/season-1` so the lab reads the real Chapter 1. He records the consent statement and about 3 minutes of reading, the voice is made, and he hears Chapter 1. Optional: a fal.ai key to compare Chatterbox.
-4. Update `docs/redesign/voice/README.md` where it says the real Chapter 1 doesn't exist yet.
-5. Bring Jon the open decisions below.
-6. Later: the remaining 57 chapters of Season 1 via the prompt kit, and the MVP build.
+1. Jon reads Chapters 1–3 via the review packet and leaves Must / Should / Idea notes.
+2. First voice milestone, with Jon: follow `docs/redesign/voice/README.md`. Needs an ElevenLabs Starter account and key in `.env.local`, with `STORY_CONTENT_DIR=docs/redesign/private/season-1` so the lab reads the real Chapter 1. Private renders are already on this MacBook under `docs/redesign/private/season-1/` (never commit). Optional: a fal.ai key to compare Chatterbox.
+3. Update `docs/redesign/voice/README.md` where it still says the real Chapter 1 doesn't exist yet.
+4. Bring Jon the open decisions below (also listed in the review packet).
+5. Later: the remaining 57 chapters of Season 1 via the prompt kit, and the MVP build.
 
 ## Open decisions for Jon
 

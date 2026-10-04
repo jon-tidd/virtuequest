@@ -92,10 +92,10 @@
       "id": "ch3.p13",
       "varies_by": "family_size",
       "versions": {
-        "1": "At the gate there were hugs all round, and a proper goodbye. Then off they went in the gold of the afternoon, Ember in front and [[child:eldest]] carrying the lantern by its ring handle, as steady as steady.",
-        "2": "At the gate there were hugs all round, and a proper goodbye. Then off they went in the gold of the afternoon, [[child:eldest]] carrying the lantern by its ring handle, as steady as steady.",
-        "3": "At the gate there were hugs all round, and a proper goodbye. Then off they went in the gold of the afternoon, [[child:eldest]] carrying the lantern by its ring handle, as steady as steady.",
-        "4": "At the gate there were hugs all round, and a proper goodbye. Then off they went in the gold of the afternoon, [[child:eldest]] carrying the lantern by its ring handle, as steady as steady."
+        "1": "At the gate there were hugs, and a proper goodbye. [[child:eldest]] brought the little brass bell. Then off they went, Ember in front, [[child:eldest]] carrying the lantern by its ring handle, as steady as steady.",
+        "2": "At the gate there were hugs, and a proper goodbye. [[child:youngest]] brought the little brass bell. Then off they went, [[child:eldest]] carrying the lantern by its ring handle, as steady as steady.",
+        "3": "At the gate there were hugs, and a proper goodbye. [[child:youngest]] brought the little brass bell. Then off they went, [[child:eldest]] carrying the lantern by its ring handle, as steady as steady.",
+        "4": "At the gate there were hugs, and a proper goodbye. [[child:youngest]] brought the little brass bell. Then off they went, [[child:eldest]] carrying the lantern by its ring handle, as steady as steady."
       }
     },
     {
@@ -528,7 +528,7 @@
     },
     {
       "id": "p14",
-      "text": "At the gate there were hugs all round, and a proper goodbye. Then off they went in the gold of the afternoon, Ember in front and Tamsin carrying the lantern by its ring handle, as steady as steady."
+      "text": "At the gate there were hugs, and a proper goodbye. Tamsin brought the little brass bell. Then off they went, Ember in front, Tamsin carrying the lantern by its ring handle, as steady as steady."
     },
     {
       "id": "p15",

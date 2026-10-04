@@ -23,7 +23,7 @@ Engineers: the technical design is in `engine-design.md`, and providers, prices 
 
 **It doesn't (yet):**
 
-- **Read the real Chapter 1.** Season 1 chapters haven't been written yet. Until `docs/redesign/story/season-1/s1-ch01.md` exists, "Chapter 1" is the free sample page from canon §8: 6 paragraphs, about 1,200 characters. A full chapter is about 5,750. When the real file lands, the lab picks it up on its own.
+- **Point at your private Chapter 1 for the real names.** The sample-family Chapter 1 is in `docs/redesign/story/season-1/s1-ch01.md`. For your kids' names, render into `docs/redesign/private/season-1/` (see `docs/redesign/story/season-1/README.md`) and set `STORY_CONTENT_DIR=docs/redesign/private/season-1` in `.env.local`. Without that, the lab still reads the sample-family files under `docs/redesign/story/season-1/`.
 - **Work inside the real app.** There are no accounts, no Supabase, and nothing on the live site.
 - **Invite Grandma by text.** Whoever records has to sit at your computer.
 - **Record real chapters in someone's actual voice** (the RecordChapter mockup), or offer a "Who reads tonight?" picker (the Voices mockup). Those are app features for later.

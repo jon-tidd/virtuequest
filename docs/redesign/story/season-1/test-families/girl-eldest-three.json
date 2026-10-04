@@ -1,0 +1,120 @@
+{
+  "family_id": "fam_test_girl_eldest",
+  "children": [
+    {
+      "slot": "eldest",
+      "name": "Nora",
+      "nickname": null,
+      "age": 8,
+      "band": "7-9",
+      "rung": "Big",
+      "pronoun": "she",
+      "telling": "chapter",
+      "look": {
+        "skin_tone": "tone 2",
+        "hair": "curls",
+        "hair_color": "brown",
+        "glasses": false,
+        "freckles": false,
+        "clothes": "hooded cloak",
+        "clothes_color": "green",
+        "extras": [],
+        "mobility": null,
+        "hearing": null,
+        "communication": null,
+        "equipment_words": null
+      },
+      "favorites": {
+        "animal": "otters",
+        "loves": "build things",
+        "worry_shared": "making mistakes"
+      }
+    },
+    {
+      "slot": "middle",
+      "name": "Sam",
+      "nickname": null,
+      "age": 5,
+      "band": "5-6",
+      "rung": "Middle",
+      "pronoun": "he",
+      "telling": "chapter",
+      "look": {
+        "skin_tone": "tone 2",
+        "hair": "short",
+        "hair_color": "blond",
+        "glasses": false,
+        "freckles": false,
+        "clothes": "small backpack",
+        "clothes_color": null,
+        "extras": [],
+        "mobility": null,
+        "hearing": null,
+        "communication": null,
+        "equipment_words": null
+      },
+      "favorites": {
+        "animal": "frogs",
+        "loves": "paint",
+        "worry_shared": "the dark"
+      }
+    },
+    {
+      "slot": "youngest",
+      "name": "Pip",
+      "nickname": null,
+      "age": 3,
+      "band": "3-4",
+      "rung": "Little",
+      "pronoun": "he",
+      "telling": "picture",
+      "look": {
+        "skin_tone": "tone 2",
+        "hair": "curls",
+        "hair_color": "blond",
+        "glasses": false,
+        "freckles": false,
+        "clothes": "pinafore",
+        "clothes_color": "cream",
+        "extras": [],
+        "mobility": null,
+        "hearing": null,
+        "communication": null,
+        "equipment_words": null
+      },
+      "favorites": {
+        "animal": "dinosaurs",
+        "loves": "climb",
+        "worry_shared": null
+      }
+    }
+  ],
+  "grandparent": {
+    "setup": "one",
+    "people": [
+      {
+        "called": "Grandma",
+        "name": "Ruth",
+        "pronoun": "she"
+      }
+    ],
+    "story_called": "Grandma",
+    "story_name": "Grandma Ruth"
+  },
+  "parents": {
+    "setup": "two",
+    "called": "Mom and Dad",
+    "pronoun": null
+  },
+  "pet": null,
+  "faith_on": true,
+  "house_translation": null,
+  "cast_alternates": {},
+  "place_in_season": {
+    "season": 1,
+    "part": 1,
+    "chapter": 1,
+    "turn_slot": "eldest",
+    "lead_slot": "youngest"
+  }
+}
